@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ExceptionTestsSuite">
+    <test name="ExceptionTests">
+        <groups>
+            <run>
+                <include name="exception"/>
+                <include name="data-driven"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="org.example.MainTest"/>
+        </classes>
+    </test>
+</suite>
